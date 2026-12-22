@@ -237,6 +237,10 @@ run:
 			then perl -i -p -e "s/amap01/${JOBNAME}$${iRealization}/g" job.long;  	\
 			qsub job.long;								\
 		fi;										\
+		if [[ "${MACHINE}" == "athfe" ]];						\
+			then perl -i -p -e "s/amap01/${JOBNAME}$${iRealization}/g" job.long;  	\
+			qsub job.long;								\
+		fi;										\
 	done
 
 #########################################################################################
